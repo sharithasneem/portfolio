@@ -42,7 +42,7 @@ export default function Footer() {
                         <GoArrowUpRight size={14} className="ml-1" />
                     </Link>
                     <Link
-                        href="mailto:sharibathasneem27gmail.com"
+                        href="mailto:sharibathasneem27@gmail.com"
                         className="flex items-center text-xs sm:text-sm md:text-base lg:text-lg hover:text-gray-400 transition"
                     >
                         Email me
